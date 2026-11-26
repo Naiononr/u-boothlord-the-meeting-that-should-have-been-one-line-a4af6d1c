@@ -8,7 +8,7 @@ Entry for the make.fun bounty **The Meeting That Should Have Been One Line**: wr
 
 The line:
 
-> The only thing this meeting decided was that we need another meeting.
+> We spent an hour deciding nothing, then scheduled another meeting to decide it.
 
 ## Run it
 
